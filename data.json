@@ -1,17 +1,17 @@
 {
   "stats": {
-    "total_citations": 2082,
+    "total_citations": 2141,
     "h_index": 18,
     "i10_index": 22
   },
-  "updated_at": "2026-11-16T17:55:48.302795+00:00",
+  "updated_at": "2026-11-23T19:49:08.181202+00:00",
   "user_id": "oqN1dA8AAAAJ",
   "papers": [
     {
       "title": "ACoT-VLA: Action Chain-of-Thought for Vision-Language-Action Models",
       "authors": "L Zhong, Y Liu, Y Wei, Z Xiong, M Yao, S Liu, G Ren",
       "venue": "CVPR 2026, 2026",
-      "citations": 58,
+      "citations": 59,
       "year": 2026,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:mvPsJ3kp5DgC",
       "field": "VLA",
@@ -26,7 +26,7 @@
       "title": "Roboclaw: An agentic framework for scalable long-horizon robotic tasks",
       "authors": "Ruiying Li, Yunlang Zhou, YuYao Zhu, Kylin Chen, Jingyuan Wang, Sukai Wang, Kongtao Hu, Minhui Yu, Bowen Jiang, Zhan Su, Jiayao Ma, Xin He, Yongjian Shen, Yang Yang, Guanghui Ren, Maoqing Yao, Wenhao Wang, Yao Mu",
       "venue": "ECCV 2026, 2026",
-      "citations": 47,
+      "citations": 56,
       "year": 2026,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:1qzjygNMrQYC",
       "field": "Robot Learning",
@@ -42,10 +42,20 @@
       ]
     },
     {
+      "title": "AT-VLA: Adaptive Tactile Injection for Enhanced Feedback Reaction in Vision-Language-Action Models",
+      "authors": "X Li, M Cai, J Xu, J Zhu, H Fan, Y Shen, G Ren, H Dong",
+      "venue": "CVPR 2026, 2026",
+      "citations": 28,
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:olpn-zPbct0C",
+      "field": "VLA",
+      "links": []
+    },
+    {
       "title": "Ge-Sim 2.0: A roadmap towards comprehensive closed-loop video world simulators for robotic manipulation",
       "authors": "Boxiang Qiu, Liliang Chen, Yue Liao, Nan Wang, Lintao Wang, Jiayi Luo, Wenzhi Zhao, Shengcong Chen, Di Chen, Ye Li, Chen Gao, Shuicheng Yan, Si Liu, Maoqing Yao, Guanghui Ren",
       "venue": "arXiv preprint arXiv:2605.27491, 2026",
-      "citations": 23,
+      "citations": 24,
       "year": 2026,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:HE397vMXCloC",
       "field": "World Model",
@@ -65,20 +75,10 @@
       ]
     },
     {
-      "title": "AT-VLA: Adaptive Tactile Injection for Enhanced Feedback Reaction in Vision-Language-Action Models",
-      "authors": "X Li, M Cai, J Xu, J Zhu, H Fan, Y Shen, G Ren, H Dong",
-      "venue": "CVPR 2026, 2026",
-      "citations": 23,
-      "year": 2026,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:olpn-zPbct0C",
-      "field": "VLA",
-      "links": []
-    },
-    {
       "title": "GE-Act 2.0: Pretraining and scaling a world-action model for robotic manipulation",
       "authors": "Renhang Liu, Wenzhi Zhao, Zhuo Yang, Liliang Chen, Pengfei Zhou, Shengcong Chen, Guanghui Ren, Youlun Peng, Rongjun Jin, Nan Wang, Sukai Wang, Xindong He, Jinyuan Feng, Ziyu Xiong, Linqing Zhong, Yifei Wei, Feng Han, Long Zhang, Da Huang, Nanshu Zhao, Chenghao Yin, Mo Wu, Zhaodong Yan, Kongtao Hu, Yuxiang Yan, Aogelijiang Niyazi, Yu Fang, Jia Zeng, Lizhu Meng, Daizhen Lv, Haoyu Cao, Zhiwen Hou, Lianjin Ye, Yuehan Niu, Zhikai Cai, Xuan Hu, Hui Min, Xiongfeng Cai, Yue Liao, Jing Wu, Soujanya Poria, Ye Li, Sanping Zhou, Maoqing Yao, AgiBot Research Team",
       "venue": "arXiv preprint arXiv:2609.05588, 2026",
-      "citations": 11,
+      "citations": 13,
       "year": 2026,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:tkaPQYYpVKoC",
       "field": "Robot Learning",
@@ -88,7 +88,7 @@
       "title": "Libra-VLA: Achieving Learning Equilibrium via Asynchronous Coarse-to-Fine Dual-System",
       "authors": "Y Wei, L Zhong, Y Liu, Y Lu, X He, M Yao, G Ren",
       "venue": "ACL 2026, 2026",
-      "citations": 5,
+      "citations": 7,
       "year": 2026,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:XiVPGOgt02cC",
       "field": "VLA",
@@ -110,6 +110,46 @@
       "links": []
     },
     {
+      "title": "RoboValue: A Fine-Grained Sim-and-Real Benchmark for Unified Evaluation of Robotic Value Models",
+      "authors": "Shengbang Liu, Zhengye Du, Zhilong Wan, Honghao Su, Chenxiang Xia, Chang Ge, Jinyang Xiao, Nan Wang, Zhipeng Hu, Huining Yuan, Shu'ang Yu, Yue Chen, Tianxing Chen, Chuankang Li, Maoqing Yao, Wenbo Ding, Yu Wang, Guanghui Ren, Chao Yu",
+      "venue": "arXiv preprint arXiv:2610.26663, 2026",
+      "citations": 1,
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:WqliGbK-hY8C",
+      "field": "Robot Learning",
+      "links": []
+    },
+    {
+      "title": "Hidden Variables Behind Real-Robot Data Quality: Lessons from Hundreds of Thousands of Hours",
+      "authors": "World Manipulation Team, Che Tsang Calvin, Xingyu Chen, Bowen Jiang, Naixiang Gao, Xiongfeng Cai, Enlin Gu, Ruiying Li, Peize Li, Mianrui Zhu, Haomiao Zhang, Xin He, Minhui Yu, Jun Zhao, Zihao Zhu, Yang Chen, Jingmei Jin, Keru Zhou, Chen Wang, Chang Zhou, Zhiwen Hou, Di Yang, Wenjun Sun, Fan Yang, Liyan Zhang, Yi Lu, Haojun Ma, Jun Zhu, Pengxin Zha, Zhaosheng Wang, Xin Zhao, Xindong He, Chiming Liu, Jianheng Song, Jiayao Ma, Maoqing Yao, Guanghui Ren, Qian Wang, Wei Shan, Yang Yang, Li Liu, Wenhao Wang",
+      "venue": "arXiv preprint arXiv:2611.22388, 2026",
+      "citations": 0,
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:JQOojiI6XY0C",
+      "field": "Robot Learning",
+      "links": []
+    },
+    {
+      "title": "Learning and Verifying Progress: Closed-Loop Agentic Planning with Progress-Enhanced Execution for Long-Horizon Vision-Language Navigation",
+      "authors": "Kangjie Zhou, Sukai Wang, Yuhan Xiao, Qinghang Liu, Zhejia Wen, ChunXuan Jiao, Wei Shan, Guanghui Ren, Maoqing Yao, Chang Liu",
+      "venue": "arXiv preprint arXiv:2611.20676, 2026",
+      "citations": 0,
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:UHK10RUVsp4C",
+      "field": "Robot Learning",
+      "links": []
+    },
+    {
+      "title": "Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training",
+      "authors": "Gongyue Teng, Yuqing Xie, Yixian Zhang, Feng Gao, Shu'ang Yu, Jiaji Rao, Sukai Wang, Guanghui Ren, Ya Zhang, Maoqing Yao, Yu Wang, Chao Yu, Xinlei Chen",
+      "venue": "arXiv preprint arXiv:2611.17394, 2026",
+      "citations": 0,
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:dQ2og3OwTAUC",
+      "field": "VLA",
+      "links": []
+    },
+    {
       "title": "Remember What Changes the Odds: Critic-Gated Event Memory for Long-Horizon Manipulation",
       "authors": "X Liu, C Li, M Yao, G Ren",
       "venue": "arXiv preprint arXiv:2611.16386, 2026",
@@ -127,16 +167,6 @@
       "year": 2026,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:LjlpjdlvIbIC",
       "field": "World Model",
-      "links": []
-    },
-    {
-      "title": "RoboValue: A Fine-Grained Sim-and-Real Benchmark for Unified Evaluation of Robotic Value Models",
-      "authors": "Shengbang Liu, Zhengye Du, Zhilong Wan, Honghao Su, Chenxiang Xia, Chang Ge, Jinyang Xiao, Nan Wang, Zhipeng Hu, Huining Yuan, Shu'ang Yu, Yue Chen, Tianxing Chen, Chuankang Li, Maoqing Yao, Wenbo Ding, Yu Wang, Guanghui Ren, Chao Yu",
-      "venue": "arXiv preprint arXiv:2610.26663, 2026",
-      "citations": 0,
-      "year": 2026,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:WqliGbK-hY8C",
-      "field": "Robot Learning",
       "links": []
     },
     {
@@ -161,7 +191,7 @@
     },
     {
       "title": "Learning from Fleet Experience: Collective Experience Learning Across 96 Robots",
-      "authors": "C Yu, S Yu, H Lin, H Zang, Y Yan, C Jiang, Z Guo, C Li, Y Chen, X Xu, ...",
+      "authors": "Chao Yu, Shu'ang Yu, Hao Lin, Hongzhi Zang, Yuxiang Yan, Chenxi Jiang, Zhen Guo, Chuankang Li, Yihao Chen, Xin Xu, Xu Fu, Jiakai Zhou, Liangzhi Shi, Hongyi Ren, Yiwei Liu, Jing Wu, Yuanqing Wang, Chen Wu, Bo Dai, Chunyu Yang, Hongliang Huang, Shuoyu Yue, Weiqi Yin, Yinuo Chen, Ruihua Chen, Chunyang Zhu, Han Xiao, Yanghao Li, Ruipu Wu, Zhikai Cai, Xiu Chen, Xu Tan, Si Liu, Yuchen Yan, Jialin Zhang, Wen Zeng, Yiming Zhou, Zixiao Huang, Xinlei Chen, Guanghui Ren, Quanlu Zhang, Boxun Li, Maoqing Yao, Yu Wang",
       "venue": "arXiv e-prints, arXiv: 2610.25736, 2026",
       "citations": 0,
       "year": 2026,
@@ -183,7 +213,7 @@
       "title": "UniVLA: Learning to Act Anywhere with Task-centric Latent Actions",
       "authors": "Q Bu, Y Yang, J Cai, S Gao, G Ren, M Yao, P Luo, H Li",
       "venue": "Robotics: Science and Systems (RSS), 2025, 2025",
-      "citations": 560,
+      "citations": 576,
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:u9iWguZQMMsC",
       "field": "VLA",
@@ -202,7 +232,7 @@
       "title": "Agibot world colosseo: A large-scale manipulation platform for scalable and intelligent embodied systems",
       "authors": "Qingwen Bu*, Jisong Cai, Li Chen, Xiuqi Cui, Yan Ding, Siyuan Feng*, Shenyuan Gao, Xindong He*, Xu Huang, Shu Jiang, Yuxin Jiang, Cheng Jing, Hongyang Li, Jialu Li, Chiming Liu*, Yi Liu, Yuxiang Lu*, Jianlan Luo, Ping Luo, Yao Mu, Yuehan Niu, Yixuan Pan, Jiangmiao Pang, Yu Qiao, Guanghui Ren*, Cheng Ruan, Jiaqi Shan, Yongjian Shen, Chengshi Shi, Mingkang Shi, Modi Shi*, Chonghao Sima, Jianheng Song*, Huijie Wang, Wenhao Wang, Dafeng Wei, Chengen Xie*, Guo Xu, Junchi Yan, Cunbiao Yang, Lei Yang, Shukai Yang, Maoqing Yao, Jia Zeng, Chi Zhang, Qinglin Zhang, Bin Zhao, Chengyue Zhao, Jiaqi Zhao, Jianchao Zhu",
       "venue": "🏆IROS 2025, Best Paper Award Finalist, 2025",
-      "citations": 467,
+      "citations": 472,
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:WbkHhVStYXYC",
       "field": "Robot Learning",
@@ -225,7 +255,7 @@
       "title": "Genie envisioner: A unified world foundation platform for robotic manipulation",
       "authors": "Yue Liao, Pengfei Zhou, Siyuan Huang, Donglin Yang, Shengcong Chen, Yuxin Jiang, Yue Hu, Jingbin Cai, Si Liu, Jianlan Luo, Liliang Chen, Shuicheng Yan, Maoqing Yao, Guanghui Ren",
       "venue": "ICLR 2026, 2025",
-      "citations": 197,
+      "citations": 204,
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:tS2w5q8j5-wC",
       "field": "World Model",
@@ -248,7 +278,7 @@
       "title": "Hume: Introducing system-2 thinking in visual-language-action model",
       "authors": "Haoming Song, Delin Qu, Yuanqi Yao, Qizhi Chen, Qi Lv, Yiwen Tang, Modi Shi, Guanghui Ren, Maoqing Yao, Bin Zhao, Dong Wang, Xuelong Li",
       "venue": "CVPR 2026, 2025",
-      "citations": 99,
+      "citations": 101,
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:738O_yMBCRsC",
       "field": "VLA",
@@ -271,7 +301,7 @@
       "title": "Enerverse: Envisioning embodied future space for robotics manipulation",
       "authors": "Siyuan Huang, Liliang Chen, Pengfei Zhou, Shengcong Chen, Zhengkai Jiang, Yue Hu, Yue Liao, Peng Gao, Hongsheng Li, Maoqing Yao, Guanghui Ren",
       "venue": "NeurIPS 2025, 2025",
-      "citations": 90,
+      "citations": 92,
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:a0OBvERweLwC",
       "field": "World Model",
@@ -284,9 +314,9 @@
     },
     {
       "title": "EO-1: An Open Unified Embodied Foundation Model for General Robot Control",
-      "authors": "D Qu, H Song, Q Chen, Z Chen, X Gao, X Ye, Q Lv, M Shi, G Ren, C Ruan, ...",
+      "authors": "Delin Qu, Haoming Song, Qizhi Chen, Zhaoqing Chen, Xianqiang Gao, Xinyi Ye, Qi Lv, Modi Shi, Guanghui Ren, Cheng Ruan, Maoqing Yao, Haoran Yang, Jiacheng Bao, Bin Zhao, Dong Wang",
       "venue": "arXiv preprint arXiv:2508.21112, 2025",
-      "citations": 76,
+      "citations": 77,
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:JoZmwDi-zQgC",
       "field": "Robot Learning",
@@ -309,7 +339,7 @@
       "title": "Enerverse-ac: Envisioning embodied environments with action condition",
       "authors": "Yuxin Jiang, Shengcong Chen, Siyuan Huang, Liliang Chen, Pengfei Zhou, Yue Liao, Xindong He, Chiming Liu, Hongsheng Li, Maoqing Yao, Guanghui Ren",
       "venue": "NeurIPS 2025 WM Workshop Outstanding Paper, 2025",
-      "citations": 64,
+      "citations": 65,
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:Tiz5es2fbqcC",
       "field": "World Model",
@@ -366,7 +396,7 @@
       "title": "Act2Goal: From World Model To General Goal-conditioned Policy",
       "authors": "P Zhou, L Chen, S Chen, D Chen, W Zhao, R Jin, G Ren, J Luo",
       "venue": "Robotics: Science and Systems (RSS), 2026, 2025",
-      "citations": 26,
+      "citations": 27,
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:BrmTIyaxlBUC",
       "field": "World Model",
@@ -381,7 +411,7 @@
       "title": "Adversarial data collection: Human-collaborative perturbations for efficient and robust robotic imitation learning",
       "authors": "S Huang, Y Liao, S Feng, S Jiang, S Liu, H Li, M Yao, G Ren",
       "venue": "arXiv preprint arXiv:2503.11646, 2025",
-      "citations": 17,
+      "citations": 18,
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:P5F9QuxV20EC",
       "field": "Robot Learning",
@@ -423,6 +453,21 @@
       ]
     },
     {
+      "title": "Unified Embodied VLM Reasoning with Robotic Action via Autoregressive Discretized Pre-training",
+      "authors": "Yi Liu, Sukai Wang, Dafeng Wei, Xiaowei Cai, Linqing Zhong, Jiange Yang, Guanghui Ren, Jinyu Zhang, Maoqing Yao, Chuankang Li, Xindong He, Liliang Chen, Jianlan Luo",
+      "venue": "arXiv preprint arXiv:2512.24125, 2025",
+      "citations": 9,
+      "year": 2025,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:q3oQSFYPqjQC",
+      "field": "VLA",
+      "links": [
+        {
+          "type": "page",
+          "url": "https://geniereasoner.github.io/GenieReasoner/"
+        }
+      ]
+    },
+    {
       "title": "Real2Edit2Real: Generating Robotic Demonstrations via a 3D Control Interface",
       "authors": "Y Zhao, H Fan, D Chen, S Chen, L Chen, X Li, G Ren, H Dong",
       "venue": "CVPR 2026, 2025",
@@ -438,21 +483,6 @@
         {
           "type": "code",
           "url": "https://github.com/Real2Edit2Real/Real2Edit2Real"
-        }
-      ]
-    },
-    {
-      "title": "Unified Embodied VLM Reasoning with Robotic Action via Autoregressive Discretized Pre-training",
-      "authors": "Yi Liu, Sukai Wang, Dafeng Wei, Xiaowei Cai, Linqing Zhong, Jiange Yang, Guanghui Ren, Jinyu Zhang, Maoqing Yao, Chuankang Li, Xindong He, Liliang Chen, Jianlan Luo",
-      "venue": "arXiv preprint arXiv:2512.24125, 2025",
-      "citations": 7,
-      "year": 2025,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oqN1dA8AAAAJ&pagesize=100&citation_for_view=oqN1dA8AAAAJ:q3oQSFYPqjQC",
-      "field": "VLA",
-      "links": [
-        {
-          "type": "page",
-          "url": "https://geniereasoner.github.io/GenieReasoner/"
         }
       ]
     },
